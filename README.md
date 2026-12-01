@@ -22,8 +22,8 @@ Python, scikit-learn, FastAPI, pytest, Docker
 PostgreSQL, SQL, Database Design, Query Optimization
 [View Project]
 
-### Tableau Dashboard Project
-Tableau, Data Visualization, KPI Reporting  
+### Power BI Dashboard Project
+Data wrangling and cleaning, data transformation, dashboard creation  
 [View Project]
 
 ### Logistic Regression 
@@ -31,16 +31,14 @@ Tableau, Data Visualization, KPI Reporting
 
 ### Sentiment Analysis on Amazon Reviews
 
-### Paycheck Planner Application
-Python, Streamlit, SQLite, Altair
-https://github.com/Katherriv/payglow-paycheck-planner?utm_source=chatgpt.com
+
 
 ## Technical Skills
 
 ### Languages & Tools
 - Databases: PostgreSQL, SQLite, MongoDB
 - Languages and Analysis: SQL, Python, pandas, NumPy, scikit-learn, statsmodels
-- Visualization: Tableau, Matplotlib, Seaborn, altair
+- Visualization: Tableau, Power BI, Matplotlib, Seaborn
 - Deployment and Workflow: FastAPI, Docker, pytest, MLflow, Git, DVC, GitLab
 
 
