@@ -20,11 +20,11 @@ Python, scikit-learn, FastAPI, pytest, Docker
 
 ### SQL Database and Query Optimization
 PostgreSQL, SQL, Database Design, Query Optimization
-[View Project]
+[View Project](https://github.com/Katherriv/market-sql-analysis)
 
 ### Power BI Dashboard Project
 Data wrangling and cleaning, data transformation, dashboard creation  
-[View Project]
+[View Project](https://github.com/Katherriv/ai-usage-workshop-analysis)
 
 ### Logistic Regression 
 [View Project]
