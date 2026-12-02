@@ -30,7 +30,7 @@ Data wrangling and cleaning, data transformation, dashboard creation
 [View Project]
 
 ### Sentiment Analysis on Amazon Reviews
-
+[View Project](https://github.com/Katherriv/amazon-review-sentiment-analysis)
 
 
 ## Technical Skills
