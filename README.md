@@ -39,7 +39,7 @@ Neural Networks, Vectorization, Lemmatization, Tokenization, Sequence padding
 
 ### Languages & Tools
 - Databases: PostgreSQL, SQLite, MongoDB
-- Languages and Analysis: SQL, Python, pandas, NumPy, scikit-learn, statsmodels
+- Languages and Analysis: SQL, Python, pandas, NumPy, scikit-learn, statsmodels, Tensorflow
 - Visualization: Tableau, Power BI, Matplotlib, Seaborn
 - Deployment and Workflow: FastAPI, Docker, pytest, MLflow, Git, DVC, GitLab
 
