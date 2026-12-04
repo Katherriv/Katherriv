@@ -22,14 +22,16 @@ Python, scikit-learn, FastAPI, pytest, Docker
 PostgreSQL, SQL, Database Design, Query Optimization
 [View Project](https://github.com/Katherriv/market-sql-analysis)
 
-### Power BI Dashboard Project
-Data wrangling and cleaning, data transformation, dashboard creation  
+### AI Usage Power BI Dashboard Analysis
+Data wrangling and cleaning, Data Transformation, Data Visualization, Storytelling, Data-driven Recommendations 
 [View Project](https://github.com/Katherriv/ai-usage-workshop-analysis)
 
-### Logistic Regression 
-[View Project]
+### Housing Prices Multiple Linear Regression 
+Exploratory Data Analysis, Linear Regression Model, OLS, Optimization, Decision-Making 
+[View Project](https://github.com/Katherriv/housing-multiple-linear-regression)
 
 ### Sentiment Analysis on Amazon Reviews
+Neural Networks, Vectorization, Lemmatization, Tokenization, Sequence padding 
 [View Project](https://github.com/Katherriv/amazon-review-sentiment-analysis)
 
 
